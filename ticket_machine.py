@@ -91,21 +91,25 @@ print("You have entered all your ticket details... Calculating cost")
 
 
 for i in range(num_tickets) :
-    if ages[x] <= 16 : 
+    if ages[i] <= 16 : 
         total_cost += child
-    elif ages[x] >=17 and ages[x] <=21:
+        
+    elif ages[i] >=17 and ages[x] <=21:
         total_cost += student
-    elif ages[x] >=22 and ages[x] <65 :
+        
+    elif ages[i] >=22 and ages[x] <65 :
         total_cost += adult
-    elif ages[x] >=65 :
+        
+    elif ages[i] >=65 :
         total_cost += senior
     
-    if seats[x] == "the best" :
+    if seats[i] == "the best" :
         total_cost += best
-    elif seats[x] == "a good" :
+   
+    elif seats[i] == "a good" :
         total_cost += good
     
-    if backstage[x] == "meet their hero" :
+    if backstage[i] == "meet their hero" :
         total_cost += VIP
 
 print(f' The total cost for all your tickets is: {total_cost}')
